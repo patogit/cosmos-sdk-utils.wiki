@@ -1,3 +1,5 @@
+General contract info: https://duckduckgo.com/?q=cosmwasm+contracts
+
 ## Deploy ecocredit contract
 
 ## Deploy custom contract
