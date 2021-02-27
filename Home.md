@@ -5,7 +5,7 @@ Let's add questions, ideas, and references.
 # Regen Network - Aplikigo-1 testnet
 8 Feburary to 15 March, 2012
 
-[Testnet plan](https://github.com/regen-network/testnets/blob/master/aplikigo-1/PLAN.md)
+**[Testnet plan](https://github.com/regen-network/testnets/blob/master/aplikigo-1/PLAN.md)** -- the most important page!
 
 [Testnet initial instructions](https://github.com/regen-network/testnets/tree/master/aplikigo-1)
 
