@@ -1,3 +1,8 @@
+# If I want to run my node in another machine what files do I need backup？ (migrate)
+priv_validator_key.json and node_key.json
+
+# Not yet sorted
+
 How can I put more than 5k tx in a single block?
 
 How can I put more than 5k messages in a single tx?
