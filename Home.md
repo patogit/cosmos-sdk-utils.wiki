@@ -32,8 +32,8 @@ patogit's repo: https://github.com/patogit/cosmos-sdk-utils
 - Make transactions for continuous 3 hours 
 - vote on the upgrade proposal
 - upgrade from v0.6.0 to v0.6.1 at Block Height 138650
--- https://docs.cosmos.network/master/modules/gov
--- https://github.com/regen-network/testnets/blob/master/aplikigo-1/tasks/phase-1/3-gir-upgrade/INSTRUCTIONS.md
+- - https://docs.cosmos.network/master/modules/gov
+- - https://github.com/regen-network/testnets/blob/master/aplikigo-1/tasks/phase-1/3-gir-upgrade/INSTRUCTIONS.md
 
 ## Phase 2
 - block analysis and more: https://github.com/onezoomin/cozval/
