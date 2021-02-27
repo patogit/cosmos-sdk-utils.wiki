@@ -9,7 +9,9 @@ Let's add questions, ideas, and references.
 
 [Testnet initial instructions](https://github.com/regen-network/testnets/tree/master/aplikigo-1)
 
-[Errors and Troubleshooting](Errors) - click here if you have an error
+[Errors and Troubleshooting](Errors) - a list of errors, possible causes, and possible solutions. You can add new errors and solutions!
+
+[Questions](Questions) - a list of questions, some with answers. Maybe you can add more questions and answers!
 
 What is Regen Network: https://www.regen.network
 
