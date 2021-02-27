@@ -8,12 +8,13 @@ There are various guides:
 - [swidnikk's instructions and scripts](https://github.com/swidnikk/regen-utils#getting-started) for setting up a node on Amazon Web Service (AWS). Scripts for `regen` and for `cosmovisor` and more.
 - Once you have installed and configured the software, there are three ways to sync up to the current block height of the network:
   - start `regen` and wait a few hours or a few days while it downloads all the blocks. At least with `fast sync` enabled in `config.toml` you will download the blocks in parallel.
-  - download a backup and use it (on the Regen validator Discord channel, search for messages from Douglas and the word `backup`). For this, you might need to run `regen unsafe-reset-all` and then put the downloaded `data` directory in it's correct place (`~/.regen/data`), and then start `regen`:
-    - download it
-    - stop your cosmovisor service
-    - backup your current data dir (~/.regen/data) : mv ~/.regen/data ~/.regen/data-backup
-    - unzip the download to create your new data dir
-    - restart cosmovisor service
+  - download a backup and use it (on the Regen validator Discord channel, search for messages from Douglas and the word `backup`). For this:
+    - `cd ~/.regen && wget <backup.zip>`
+    - `sudo systemctl stop cosmovisor` (or `stop regen` if you're not using cosmovisor)
+    - backup your current data dir (~/.regen/data) : `mv ~/.regen/data ~/.regen/data-backup`
+    - `regen unsafe-reset-all` (this step is optional, but if you had errors, this might fix things)
+    - `cd ~/.regen && unzip <backup.zip>`
+    - `sudo systemctl start cosmovisor` 
   - use `state sync` to skip all the previous blocks and jump directly to the current block height. This has not worked yet on the aplikigo-1 testnet.
 
 ## How can I recover my keys?
