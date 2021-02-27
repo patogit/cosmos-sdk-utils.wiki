@@ -1,6 +1,14 @@
 ## How can I use the command line to learn more?
 Add `--help` to any command you want to learn about. For example, `regen tx bank --help`.
 
+## How can I recover my keys?
+Use the mnemonic: `regen keys add <key-name> --recover`.
+
+## How can I recover my keys if the server was erased and I don't know the mnemonic?
+You cannot recover those keys, they are gone forever.
+
+## How can I recover keyring passphrase?
+
 ## If I want to run my node in another machine what files do I need backup？ (migrate)
 priv_validator_key.json and node_key.json
 
