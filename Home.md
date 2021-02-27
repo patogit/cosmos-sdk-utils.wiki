@@ -1,6 +1,6 @@
 Welcome to the cosmos-sdk-utils wiki!
 
-Let's add questions, ideas, and references.
+Let's add questions, ideas, and references. Here are pages in other languages: [Castellano/Español](Castellano).
 
 # Regen Network - Aplikigo-1 testnet
 - 8 Feburary to 15 March, 2012
