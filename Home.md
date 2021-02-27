@@ -27,13 +27,13 @@ Let's add questions, ideas, and references.
   - https://github.com/regen-network/testnets/blob/master/aplikigo-1/tasks/phase-1/3-gir-upgrade/INSTRUCTIONS.md
 
 ## Phase 2
-- block analysis and more: https://github.com/onezoomin/cozval/
 - Test IBC Transfers of utree token
   - https://github.com/regen-network/testnets/blob/master/aplikigo-1/tasks/phase-2/4-ibc
   - notes about IBC transactions with a relay: https://github.com/regen-network/testnets/pull/766
 - Run a custom ibc-enabled chain and transfer tokens back and forth
   - notes about IBC transactions with other chains: https://github.com/regen-network/testnets/pull/807
 - Maximum Transactions in a block and Max Messages in a transaction
+  - code to do block analysis and more: https://github.com/onezoomin/cozval/
 - vote on the upgrade proposal
 - upgrade from v0.6.1 to v0.6.2
 
