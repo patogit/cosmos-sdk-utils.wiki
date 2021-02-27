@@ -53,6 +53,7 @@ Let's add questions, ideas, and references. Here are pages in other languages: [
 
 # General links
 - What do validators do? https://github.com/cosmos/cosmos/blob/master/VALIDATORS_FAQ.md
+- Official Cosmos forum: https://forum.cosmos.network/
 - Cosmos-SDK: https://github.com/cosmos/cosmos-sdk
 - Cosmos Hub documentation: https://hub.cosmos.network/main/hub-overview/overview.html
 - Cosmos-sdk on stackoverflow: https://stackoverflow.com/questions/tagged/cosmos-sdk
