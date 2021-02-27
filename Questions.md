@@ -1,6 +1,12 @@
 ## How can I use the command line to learn more?
 Add `--help` to any command you want to learn about. For example, `regen tx bank --help`.
 
+## How can I set up a new node?
+There are various guides:
+- testnet official instructions (but it's better to use cosmovisor)
+- [patogit's instructions and scripts](https://github.com/patogit/cosmos-sdk-utils/tree/main/scripts-that-work) to setup a node with cosmovisor
+- [swidnikk's instructions and scripts](https://github.com/swidnikk/regen-utils#getting-started) for setting up a node on Amazon Web Service (AWS). Scripts for `regen` and for `cosmovisor` and more.
+
 ## How can I recover my keys?
 Use the mnemonic: `regen keys add <key-name> --recover`.
 
