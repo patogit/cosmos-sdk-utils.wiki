@@ -17,17 +17,19 @@ What is Regen Network: https://www.regen.network
 
 Regen Network official documentation: https://docs.regen.network
 
+node setup and maintenance: https://github.com/swidnikk/regen-utils
+
+patogit's repo: https://github.com/patogit/cosmos-sdk-utils
+
 ## Phase 1
 ## Phase 2
 notes about IBC transactions with a relay: https://github.com/regen-network/testnets/pull/766
 
-node setup and maintenance: https://github.com/swidnikk/regen-utils
+notes about IBC transactions with other chains: https://github.com/regen-network/testnets/pull/807
 
 block analysis and more: https://github.com/onezoomin/cozval/
 
 notes about various testnet tasks: https://gist.github.com/gotjoshua
-
-patogit's repo: https://github.com/patogit/cosmos-sdk-utils
 
 ## Phase 3
 - [Contracts](Contracts)
