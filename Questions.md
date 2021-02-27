@@ -1,5 +1,11 @@
-# If I want to run my node in another machine what files do I need backup？ (migrate)
+## How can I use the command line to learn more?
+Add `--help` to any command you want to learn about. For example, `regen tx bank --help`.
+
+## If I want to run my node in another machine what files do I need backup？ (migrate)
 priv_validator_key.json and node_key.json
+
+## How can I vote on a proposal?
+regen tx gov vote 5 yes --from YOUR_ADDRESS --chain-id aplikigo-1 --gas auto --fees=5000utree
 
 # Not yet sorted
 
