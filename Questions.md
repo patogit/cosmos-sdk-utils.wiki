@@ -28,6 +28,10 @@ You cannot recover those keys, they are gone forever.
 
 ## How can I recover keyring passphrase?
 
+## How can I prepare for an upgrade when I have cosmovisor running already?
+Here's an example of how to upgrade to v0.6.2 on the `aplikigo-1` Regen Network testnet:
+- `mkdir -p ${HOME}/.regen/cosmovisor/upgrades/Mau/bin && cd $GOPATH/src/github.com/regen-network/regen-ledger && git fetch && git checkout v0.6.2 && EXPERIMENTAL=true make build && mv build/regen ${HOME}/.regen/cosmovisor/upgrades/Mau/bin`
+
 ## If I want to run my node in another machine what files do I need backup？ (migrate)
 priv_validator_key.json and node_key.json
 
