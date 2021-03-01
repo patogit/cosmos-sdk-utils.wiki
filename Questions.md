@@ -18,6 +18,13 @@ There are various guides:
       - <7> `sudo systemctl start cosmovisor` 
   3. use `state sync` to skip all the previous blocks and jump directly to the current block height. This has not worked yet on the aplikigo-1 testnet.
 
+## How can I migrate my validator to a different server while keeping the same validator address?
+
+## What are some ways to handle my keys?
+- etch the mnemonic on a piece of titanium and put it in a safe place
+- use a password manager, like KeePassXC
+- more ways?
+
 ## How can I change the moniker name (without changing the address and keys)?
 
 ## How can I recover my keys?
