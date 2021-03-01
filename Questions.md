@@ -9,12 +9,13 @@ There are various guides:
 - Once you have installed and configured the software, there are three ways to sync up to the current block height of the network:
   1. start `regen` and wait a few hours or a few days while it downloads all the blocks. At least with `fast sync` enabled in `config.toml` you will download the blocks in parallel.
   2. download a backup and use it (on the Regen validator Discord channel, search for messages from Douglas and the word `backup`). For this:
-    - `cd ~/.regen && wget <backup.zip>`
-    - `sudo systemctl stop cosmovisor` (or `stop regen` if you're not using cosmovisor)
-    - backup your current data dir (~/.regen/data) : `mv ~/.regen/data ~/.regen/data-backup`
-    - `regen unsafe-reset-all` (this step is optional, but if you had errors, this might fix things)
-    - `cd ~/.regen && unzip <backup.zip>`
-    - `sudo systemctl start cosmovisor` 
+    1. use a web browser to check what the latest backup is at http://135.181.32.203:8080/
+    2. `cd ~/.regen && wget http://135.181.32.203:8080/data-<latest-block-height>.zip` (replace latest-block-height with result from step 1.
+    3. `sudo systemctl stop cosmovisor` (or `stop regen` if you're not using cosmovisor)
+    4. backup your current data dir (~/.regen/data) : `mv ~/.regen/data ~/.regen/data-backup`
+    5. `regen unsafe-reset-all` (this step is optional, but if you had errors, this might fix things)
+    6. `cd ~/.regen && unzip <backup.zip>`
+    7. `sudo systemctl start cosmovisor` 
   3. use `state sync` to skip all the previous blocks and jump directly to the current block height. This has not worked yet on the aplikigo-1 testnet.
 
 ## How can I recover my keys?
