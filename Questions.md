@@ -18,6 +18,8 @@ There are various guides:
       - <7> `sudo systemctl start cosmovisor` 
   3. use `state sync` to skip all the previous blocks and jump directly to the current block height. This has not worked yet on the aplikigo-1 testnet.
 
+## How can I change the moniker name (without changing the address and keys)?
+
 ## How can I recover my keys?
 Use the mnemonic: `regen keys add <key-name> --recover`.
 
