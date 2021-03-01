@@ -38,7 +38,15 @@ priv_validator_key.json and node_key.json
 ## How can I vote on a proposal?
 regen tx gov vote 5 yes --from YOUR_ADDRESS --chain-id aplikigo-1 --gas auto --fees=5000utree
 
+## How can I print a list of who signed a block, ordered by time of signature?
+`regen query block 286620 | jq '.block.last_commit.signatures | sort_by(.timestamp) | to_entries | map({sig:.value, index:.key})'`
+
 # Not yet sorted
+
+is there any way to see the node version besides the regen version?
+maybe there is telemetry?
+
+How can docker be used to run a validator node? What are the reasons and disadvantages?
 
 How can I put more than 5k tx in a single block?
 
