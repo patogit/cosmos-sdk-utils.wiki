@@ -28,6 +28,23 @@ transferFrom: (owner: string, recipient: string, amount: string) => Promise<stri
 
 - regen tx wasm execute <contract address> '{"increase_allowance":{"amount": "1500", "spender":"<account address that is granted the allowance>"}}' --from <token-owner> --chain-id aplikigo-1 --gas-prices 0.025utree
 
+### Sending
+Ah yes, recipient is the account you want to transfer to.  Then you have to sign the tx as the spender. The spender is allowed to use a certain amount of owner's tokens.
+regen tx wasm execute "$CONTRACT_ADDRESS" '{"transfer_from": {"owner": "regen:1ky56h2ndwrgcxxr3s3g4uzseaj2mhthznheqhw", "recipient": "<account-that-should-receive-tokens>", "amount": "1"}}  --from regen:15gf7yh8p3pg8s2nn07avx7wuhx85zquglh65wf
+
+Ok, lesson learned, to make --from input visible it needs to be funded first. Just transfer tokens doesn't make address visible.
+
+regen tx wasm execute "$CONTRACT_ADDRESS" '{"transfer_from": {"owner": "regen:1ky56h2ndwrgcxxr3s3g4uzseaj2mhthznheqhw", "recipient": "regen:15gf7yh8p3pg8s2nn07avx7wuhx85zquglh65wf", "amount": "10"}}' \
+  --from "regen:15gf7yh8p3pg8s2nn07avx7wuhx85zquglh65wf" \
+  --chain-id "aplikigo-1" \
+  --memo "PoSFreak" \
+  --fees="2000000utree" \
+  --gas="10000000" -y \
+  --node "$NODE"
+
+this is long story :smile: You need to be sure no one of this keys are same, all keys need to be funded already.
+Also allowance need to be set which is -eq or -gt send amount.
+
 
 ## Deploy ecocredit contract
 
