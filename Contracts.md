@@ -1,6 +1,11 @@
 General contract info: https://duckduckgo.com/?q=cosmwasm+contracts
 
 ## Deploy contract
+### Understand the contract
+- Where do you get this information Douglas ?
+
+- It's not userfriendly, I look at the contract repo. Specifically: cosmwasm-plus/contracts/cw20-base/schema.   handle_msg.json describes the transaction messages. query_msg.json describes all queries.
+
 ### See balances
 - is there a way to see a balance of our new tokens?
 - `regen q wasm contract-state smart <contract-address> '{"balance":{"address": "<your address>"}}'`
