@@ -51,3 +51,11 @@ Also allowance need to be set which is -eq or -gt send amount.
 ## Deploy ibc contract
 - https://medium.com/confio/a-peek-at-multi-chain-contracts-93cde6875cf5
 - https://github.com/cosmos/ics/blob/master/ibc/4_IBC_USECASES.md#multichain-contracts
+
+## Errors
+### Code 19
+root@Regen:~/cosmwasm-plus# regen tx wasm store artifacts/cw20_base.wasm --chain-id aplikigo-1 --from dunker232 --fees 40000utree --gas 1500000 -y --offline --account-number 11601 --sequence 7
+Enter keyring passphrase:
+{"height":"0","txhash":"C2642A637B9440E0E5DE8CBE1BA42566658CC8BED26D58A45F60E1119A7F9901","codespace":"sdk","code":19,"data":"","raw_log":"","logs":[],"info":"","gas_wanted":"0","gas_used":"0","tx":null,"timestamp":""}
+
+Code 19 means the tx is already in the mempool of your node. When it is in the mempool it means that its not included in a block yet.  If it is not included yet, I doubt it will ever be,  The only way to clear the mempool ist to restart your node I think.
