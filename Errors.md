@@ -1,3 +1,5 @@
+All errors can be found here: https://github.com/cosmos/cosmos-sdk/blob/f2ee972e31e00eb5604b613f50255f848dfe61c0/types/errors/errors.go
+
 ## ERR Error with msg err="error part set unexpected index"
 reported by KingSuper
 
