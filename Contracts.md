@@ -1,6 +1,11 @@
 General contract info: https://duckduckgo.com/?q=cosmwasm+contracts
 
 ## Deploy contract
+### See balances
+- is there a way to see a balance of our new tokens?
+- `regen q wasm contract-state smart <contract-address> '{"balance":{"address": "<your address>"}}'`
+- as long as you can find a successful tx via `regen q tx <hash>` everything is fine. It seems the explorer wasn't built to show contract txs
+
 ### Allowance
 (copied from Discord chat)
 - Anyone manage transfer_from or burn_from
