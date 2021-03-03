@@ -1,7 +1,7 @@
 General contract info: https://duckduckgo.com/?q=cosmwasm+contracts
 
 ## Deploy a contract
-Relevant for (Aplikigo-1 - Phase 3 - Task 1)
+Relevant for [Aplikigo-1 - Phase 3 - Task 1](https://github.com/regen-network/testnets/tree/master/aplikigo-1/tasks/phase-3/task-1).
 ### Understand the contract
 - Where do you get this information Douglas ?
 
