@@ -1,6 +1,7 @@
 General contract info: https://duckduckgo.com/?q=cosmwasm+contracts
 
-## Deploy contract
+## Deploy a contract
+Relevant for (Aplikigo-1 - Phase 3 - Task 1)
 ### Understand the contract
 - Where do you get this information Douglas ?
 
@@ -45,12 +46,8 @@ regen tx wasm execute "$CONTRACT_ADDRESS" '{"transfer_from": {"owner": "regen:1k
 this is long story :smile: You need to be sure no one of this keys are same, all keys need to be funded already.
 Also allowance need to be set which is -eq or -gt send amount.
 
-
-## Deploy ecocredit contract
-
 ## Deploy custom contract
 
 ## Deploy ibc contract
 - https://medium.com/confio/a-peek-at-multi-chain-contracts-93cde6875cf5
 - https://github.com/cosmos/ics/blob/master/ibc/4_IBC_USECASES.md#multichain-contracts
-
