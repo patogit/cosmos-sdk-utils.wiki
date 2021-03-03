@@ -1,5 +1,24 @@
 General contract info: https://duckduckgo.com/?q=cosmwasm+contracts
 
+## Deploy contract
+### Allowance
+(copied from Discord chat)
+- Anyone manage transfer_from or burn_from
+    - I'm getting failed to execute message; message index: 0: No allowance for this account
+    - Syntax looks very direct, but something I'm don't wrong 
+transferFrom: (owner: string, recipient: string, amount: string) => Promise<string>
+
+- Yes I was able to do it. You have to set an allowance first with:
+    - {"increase_allowance":{"amount": "15", "spender":"<account address that will be able to use your funds>"}}
+
+- To check allowance:
+    - regen q wasm contract-state smart <contract-addr> '{"allowance":{"owner": "regen:16nygkla7ylywp6z6dacwt48tn6x5ujew03xjju", "spender": "regen:1klj7vhnk5rsln587uv8v59euqwd3ng055gy67a"}}'
+
+- could you please provide full command for increasing allowance
+
+- regen tx wasm execute <contract address> '{"increase_allowance":{"amount": "1500", "spender":"<account address that is granted the allowance>"}}' --from <token-owner> --chain-id aplikigo-1 --gas-prices 0.025utree
+
+
 ## Deploy ecocredit contract
 
 ## Deploy custom contract
