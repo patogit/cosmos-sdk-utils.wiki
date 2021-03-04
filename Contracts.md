@@ -53,6 +53,8 @@ Also allowance need to be set which is -eq or -gt send amount.
 The only person who achieved this and provided documentation was Douglas, [here are his notes](https://github.com/BlockscapeNetwork/aplikigo-diary/tree/master/phase-3).
 
 ## Deploy custom contract
+- [notes from gotjoshua](https://github.com/regen-network/testnets/pull/926)
+
 
 ## Deploy ibc contract
 - https://medium.com/confio/a-peek-at-multi-chain-contracts-93cde6875cf5
