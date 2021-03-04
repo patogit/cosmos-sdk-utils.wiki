@@ -49,6 +49,9 @@ regen tx wasm execute "$CONTRACT_ADDRESS" '{"transfer_from": {"owner": "regen:1k
 this is long story :smile: You need to be sure no one of this keys are same, all keys need to be funded already.
 Also allowance need to be set which is -eq or -gt send amount.
 
+### Create a custom message in a contract and deploy it
+The only person who achieved this and provided documentation was Douglas, [here are his notes](https://github.com/BlockscapeNetwork/aplikigo-diary/tree/master/phase-3).
+
 ## Deploy custom contract
 
 ## Deploy ibc contract
