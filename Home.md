@@ -11,9 +11,11 @@ Let's add questions, ideas, and references. Here are pages in other languages: [
 - What is Regen Network: https://www.regen.network
 - Regen Network official documentation: https://docs.regen.network
 - [blog post about this testnet](https://medium.com/regen-network/apliki%C4%9Do-regen-networks-final-pre-launch-incentivized-testnet-2e353dffb4b6), with links to info about previous testnets.
-- notes about various testnet tasks: https://gist.github.com/gotjoshua
-- node setup and maintenance: https://github.com/swidnikk/regen-utils
-- patogit's repo: https://github.com/patogit/cosmos-sdk-utils
+- notes and ideas from testnet participants:
+    - notes about various testnet tasks: https://gist.github.com/gotjoshua
+    - node setup and maintenance: https://github.com/swidnikk/regen-utils
+    - patogit's repo: https://github.com/patogit/cosmos-sdk-utils
+    - Douglas / Blockscape's notes from the testnet: https://github.com/BlockscapeNetwork/aplikigo-diary
 
 ## Phase 1
 - Gentx submission
