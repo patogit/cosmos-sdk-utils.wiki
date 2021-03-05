@@ -26,7 +26,8 @@ There are various guides:
 - more ways?
 
 ## How can I set my PATH to include the correct `regen` after installing `cosmovisor`?
-```echo "export PATH=/home/$USER/.regen/cosmovisor/current/bin:\$PATH" >> ~/.profile
+```
+echo "export PATH=/home/$USER/.regen/cosmovisor/current/bin:\$PATH" >> ~/.profile
 . /home/$USER/.profile
 rm $GOBIN/regen
 which regen
