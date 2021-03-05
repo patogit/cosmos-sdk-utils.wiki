@@ -3,7 +3,7 @@ Welcome to the cosmos-sdk-utils wiki!
 Let's add questions, ideas, and references. Here are pages in other languages: [Castellano/Español](Castellano).
 
 # Regen Network - Aplikigo-1 testnet
-- 8 Feburary to 15 March, 2012
+- 8 Feburary to 8 March, 2012
 - **[Testnet plan](https://github.com/regen-network/testnets/blob/master/aplikigo-1/PLAN.md)** -- the most important page!
 - [Testnet initial instructions](https://github.com/regen-network/testnets/tree/master/aplikigo-1)
 - [Errors and Troubleshooting](Errors) - a list of errors, possible causes, and possible solutions. You can add new errors and solutions!
