@@ -70,6 +70,7 @@ Contract version too old for this VM?: create wasm contract failed"
 This will be compatible with later versions of `regen-ledger`, and you can read more about IBC contracts here:
 - https://medium.com/confio/a-peek-at-multi-chain-contracts-93cde6875cf5
 - https://github.com/cosmos/ics/blob/master/ibc/4_IBC_USECASES.md#multichain-contracts
+- To actually implement IBC contracts, you have to deploy `ibc-reflect` and `reflect` on one chain, and `ibc-reflect-send` on another chain. See details in the [cosmwasm repo](https://github.com/CosmWasm/cosmwasm/tree/main/contracts).
 
 ## Errors
 ### Code 19
