@@ -29,7 +29,7 @@ Let's add questions, ideas, and references. Here are pages in other languages: [
   - https://docs.cosmos.network/master/modules/gov
   - https://github.com/regen-network/testnets/blob/master/aplikigo-1/tasks/phase-1/3-gir-upgrade/INSTRUCTIONS.md
 
-## Phase 2
+## Phase 2 - [IBC - Inter-Blockchain Communication protocol](IBC)
 - Test IBC Transfers of utree token
   - https://github.com/regen-network/testnets/blob/master/aplikigo-1/tasks/phase-2/4-ibc
   - notes about IBC transactions with a relay: https://github.com/regen-network/testnets/pull/766
@@ -42,15 +42,15 @@ Let's add questions, ideas, and references. Here are pages in other languages: [
 
 ## Phase 3
 - [Contracts](Contracts)
-  - Deploy ecocredit contract
+  - Deploy cw20_base contract
   - Deploy custom contract
-  - Deploy ibc contract
 - [Groups module](Groups)
   - Create group, create policy and execute policy
 - [Data module](Data)
   - Test Data & ecocredit Module
 
 ## Bonus
+- Deploy IBC contract
 - P2P/Mempool attacks - Bringing 60% nodes down (Should publish a blogpost with details and possible proofs)
 
 # General links
