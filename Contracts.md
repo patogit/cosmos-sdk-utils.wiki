@@ -57,6 +57,7 @@ The only person who achieved this and provided documentation was Douglas, [here 
 
 
 ## Deploy ibc contract
+The `v0.6.2` of `regen-ledger` used on this testnet is not capable of handling the only existing IBC contracts (`ibc-reflect-send` and `ibc-reflect`). For details, see [this pull request](https://github.com/CosmWasm/cosmwasm/issues/826).
 - https://medium.com/confio/a-peek-at-multi-chain-contracts-93cde6875cf5
 - https://github.com/cosmos/ics/blob/master/ibc/4_IBC_USECASES.md#multichain-contracts
 
