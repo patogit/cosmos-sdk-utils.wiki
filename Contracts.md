@@ -57,7 +57,7 @@ The only person who achieved this and provided documentation was Douglas, [here 
 
 
 ## Deploy ibc contract
-The `v0.6.2` of `regen-ledger` used on this testnet is not capable of handling the only existing IBC contracts (`ibc-reflect-send` and `ibc-reflect`). For details, see [this pull request](https://github.com/CosmWasm/cosmwasm/issues/826). Attempting to store the contract gives this error:
+The `v0.6.2` of `regen-ledger` used on this testnet is not capable of handling IBC contracts. For details, see [this pull request](https://github.com/CosmWasm/cosmwasm/issues/826). Attempting to store the contract gives this error:
 ```
 failed to execute message; message index: 0:
 Error calling the VM: Error during static Wasm validation:
