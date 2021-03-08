@@ -57,7 +57,17 @@ The only person who achieved this and provided documentation was Douglas, [here 
 
 
 ## Deploy ibc contract
-The `v0.6.2` of `regen-ledger` used on this testnet is not capable of handling the only existing IBC contracts (`ibc-reflect-send` and `ibc-reflect`). For details, see [this pull request](https://github.com/CosmWasm/cosmwasm/issues/826).
+The `v0.6.2` of `regen-ledger` used on this testnet is not capable of handling the only existing IBC contracts (`ibc-reflect-send` and `ibc-reflect`). For details, see [this pull request](https://github.com/CosmWasm/cosmwasm/issues/826). Attempting to store the contract gives this error:
+```
+failed to execute message; message index: 0:
+Error calling the VM: Error during static Wasm validation:
+Wasm contract doesn't have required export:
+\"cosmwasm_vm_version_4\".
+Exports required by VM: [\"cosmwasm_vm_version_4\",
+\"query\", \"init\", \"handle\", \"allocate\", \"deallocate\"].
+Contract version too old for this VM?: create wasm contract failed"
+```
+This will be compatible with later versions of `regen-ledger`, and you can read more about IBC contracts here:
 - https://medium.com/confio/a-peek-at-multi-chain-contracts-93cde6875cf5
 - https://github.com/cosmos/ics/blob/master/ibc/4_IBC_USECASES.md#multichain-contracts
 
