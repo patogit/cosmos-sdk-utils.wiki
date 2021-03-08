@@ -1,0 +1,2 @@
+- The official documentation for the inter-blockchain communication protocol: https://ibcprotocol.org/
+- Tutorial using Starport: https://github.com/tendermint/starport/blob/develop/docs/1%20Introduction/6%20Starport%20IBC.md
