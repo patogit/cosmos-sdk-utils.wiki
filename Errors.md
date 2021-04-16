@@ -14,3 +14,11 @@ When does this happen: On a new node with new keys, enabled state sync and set f
 ## regen.service: Main process exited, code=exited, status=2/INVALIDARGUMENT
 - Occurs in logs of a node that shuts down every minute. Previous line in logs ends with `[...]/app/regen/main.go:12 +0x2a`
 - reported by aliefaisala 2021-02-28
+
+## Error: rpc error: code = InvalidArgument desc = account sequence mismatch, expected 14, got 13: incorrect account sequence: invalid request
+Account sequence mismatch could be caused by attempting offline transactions. Maybe it could be caused by using certain wallets (unconfirmed) and surely there are other causes too (like what?). One way to solve this is by erasing everthing!!!! Warning!!! If you do this, all the block history will be erased, and your validator will have to sync from block height 0 -- this can take about 20 minutes for each day of chain history. To erase all that history:
+```
+sudo systemctl stop regen
+regen unsafe-reset-all
+sudo systemctl start regen
+```
